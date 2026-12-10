@@ -1,0 +1,2 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f08,,Cyclist,Bình,Huyền,3,E5,nang,khong,PL,"Phân xử offline: cam07 thấy người áo xanh đeo ba lô đỏ đang ngồi và cầm tay lái; cam08 xác nhận cùng người sau hàng cây. Theo R-NFTK-05, lớp là Cyclist. Chiếu LiDAR lên hai camera: điểm ở vùng nghi ngờ lẫn với tán cây và các bề mặt ở nhiều độ sâu. Chưa tách được biên xe và đáy để dựng cuboid tin cậy. Giữ E5 chưa sửa, chuyển QC5 phân xử. Đây là cùng ca s01f08 đã ghi ở K1.",khong

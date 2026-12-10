@@ -19,12 +19,35 @@ Checker cũng đọc LiDAR thật của 3 frame dùng trong Day 14 để kiểm 
 
 Trên task CVAT pilot gồm hai frame, checker đọc đúng snapshot 48 cuboid vừa xuất và sinh 36 cờ để rà thử luồng.
 
-## Cách đo trên lô chính thức
+## Kết quả trên lô chính thức vòng 1
 
-Đo trên snapshot T và K1 của cả 4 phần việc. Dùng khóa phiên bản, frame, ID hộp và mã lỗi để nối audit. Ca E5 không có ID hộp đi vào lượt quét frame. Cờ chưa khớp audit phải mở lại đúng chứng cứ trước khi quyết định cờ nhầm.
+Chạy checker hiện tại trên 8 snapshot T và K1 của L1–L4, dùng lịch `schedule.csv` và LiDAR Data-VF của 24 frame. Nối 104 dòng audit từ tám lượt kiểm theo khóa snapshot, frame, ID hộp và mã lỗi. Lượt 2 được so với T và lượt 3 được so với K1, tức bản người kiểm nhận trước khi sửa.
 
-Chưa có lịch frame, audit và snapshot Day 24. Precision và recall của lô chính thức chờ tử số và mẫu số từ `scripts/script_eval.py`.
+Checker sinh **174 cờ**, trong đó **11 cờ khớp audit**. Recall theo audit là **11/69 = 15,9%** và precision tối thiểu là **11/174 = 6,3%**. Trong 104 dòng audit, 10 E5 không có ID hộp và 25 dòng có ID không tìm thấy trong snapshot tương ứng (17 E8, 5 E6, 2 E2, 1 E4). Các dòng đó nằm ngoài mẫu đo theo hộp.
+
+| Mã lỗi | Cờ | Audit đối chiếu được | Khớp | Recall theo audit | Precision tối thiểu |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| E1 | 5 | 3 | 0 | 0/3 | 0/5 |
+| E2 | 41 | 8 | 7 | 7/8 (87,5%) | 7/41 (17,1%) |
+| E3 | 29 | 7 | 4 | 4/7 (57,1%) | 4/29 (13,8%) |
+| E4 | 0 | 4 | 0 | 0/4 | `null` |
+| E6 | 2 | 17 | 0 | 0/17 | 0/2 |
+| E7 | 97 | 3 | 0 | 0/3 | 0/97 |
+| E8 | 0 | 27 | 0 | 0/27 | `null` |
+
+Precision là cận dưới vì audit có thể bỏ sót lỗi. Trong 163 cờ chưa khớp có 97 cờ R_LECH_TAM. Cần xem lại bằng chứng từng trường hợp để kết luận cờ nhầm. Với `r1_L2_K1.csv`, `s02f17 #3366` có cờ E3 khớp audit và cờ E6 không khớp. Audit K2 xác nhận người đi bộ trên cam01/cam03/cam07 và ghi sửa kích thước hộp, nên cờ thưa điểm không phải căn cứ để xóa hộp. Ở `s01f31 #3344` trên cùng snapshot, audit ghi E8 vì hàng cây che dưới thân xe. Checker hiện chưa có luật đánh giá mức che khuất. `null` nghĩa là không có cờ để tính precision cho mã đó.
+
+E3 được đo bằng ngưỡng hiện tại theo Đơn A trên nhãn vòng 1. Báo cáo ghi hiệu năng của checker hiện tại trên dữ liệu và audit vòng 1. Vòng 2 đã dùng checker để sàng lọc. Ví dụ, K2 của L1 kiểm 20 cờ trên 39 hộp và chuyển một ca E5 cấp frame ở `s01f08` sang QC5. Đo đủ vòng 2 còn chờ snapshot và audit L3 K1 của Bình, sau đó là kiểm K2 của L3 và L4.
+
+### Chạy lại
+
+Chạy từ thư mục gốc của repo. Gộp các audit theo lượt vào thư mục local để đo. Báo cáo gộp chính thức thuộc phần của Bình.
 
 ```sh
-python scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv --data-vf "DUONG_DAN_DATA_VF" --round 1 --flags-out ket-qua/flags_eval_r1.csv --out ket-qua/script_eval_r1.json
+mkdir -p local/script_eval
+awk 'FNR > 1 || NR == 1' ket-qua/audit_log_r1_L*_K*.csv > local/script_eval/audit_log_r1_working.csv
+python scripts/script_eval.py ket-qua/checks.py local/script_eval/audit_log_r1_working.csv \
+  --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv \
+  --data-vf "DUONG_DAN_DATA_VF" --round 1 \
+  --flags-out local/script_eval/flags_r1.csv --out local/script_eval/r1.json
 ```
