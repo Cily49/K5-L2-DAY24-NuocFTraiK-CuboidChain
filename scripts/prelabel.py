@@ -139,7 +139,8 @@ def cmd_push(args):
             # CVAT 3D cuboids carry 16 numbers: x,y,z, rx,ry,rz, l,w,h then 7 zeros.
             points = [b["x"], b["y"], b["z"], 0.0, 0.0, b["yaw"], b["l"], b["w"], b["h"]] + [0.0] * 7
             shapes.append(models.LabeledShapeRequest(type="cuboid", frame=index[b["frame"]],
-                                                     label_id=labels[b["cls"]], points=points))
+                                                     label_id=labels[b["cls"]], points=points,
+                                                     occluded=b["occluded"] == "1"))
         task.update_annotations(models.PatchedLabeledDataRequest(shapes=shapes))
     print(f"Đã đẩy {len(shapes)} cuboid; bỏ qua {skipped} (frame hoặc lớp không có trong task)")
 
