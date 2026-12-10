@@ -1,0 +1,4 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s03f08,302,Car,Ngọc,Bình,2,E4,chinh,co,PL,Van trắng có chữ dịch vụ chở hàng và chuyển nhà ở cam01 và cam03; đổi Car thành Truck theo R-NFTK-05
+1,L4,s01f43,,Pedestrian,Ngọc,Bình,2,E5,nang,co,PL,"Người áo đen đứng cạnh bãi xe đạp công cộng ở cam01 và cam07; cụm LiDAR cao 1,62 m tại x=-9,8 y=-10,2, cách 14 m"
+1,L4,s01f43,,Pedestrian,Ngọc,Bình,2,E5,nang,co,PL,"Người áo đỏ cạnh xe đạp vàng ở cam01 và cam07; cụm LiDAR cao 1,62 m tại x=-10,6 y=-9,4, cách 14 m; đứng hay đang cưỡi chưa rõ nên chuyển phân xử lớp"
