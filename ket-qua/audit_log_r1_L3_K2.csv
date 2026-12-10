@@ -1,0 +1,5 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L3,s01f51,392,Pedestrian,Nam,Nam,3,E8,nhe,khong,T,"Cam01/cam07: ng??i b? xe ??p v? th?n c?y che ph?n d??i; gi? h?p K1, x?c nh?n occluded."
+1,L3,s02f32,209,Car,Nam,Nam,3,E2,chinh,co,K1,"Side: ??y K1 ?1.966 m cao h?n m?t ???ng LiDAR li?n t?c kho?ng ?2.0 m; h? t?m z 0.30 m, gi? chi?u cao."
+1,L3,s03f20,241,Car,Nam,Nam,3,E2,chinh,co,K1,"Cam07/cam08 v? LiDAR: ??y K1 ?1.066 m, m?t ???ng kho?ng ?1.50 m; h? z 0.44 m."
+1,L3,s03f20,239,Pedestrian,Nam,Nam,3,E8,nhe,khong,K1,"Cam09/cam08: ng??i ??ng th?y r?, kh?ng th?y ph?n th?n b? v?t kh?c che ? c?c g?c n?y; gi? c? occluded K1, c?n ng??i ki?m ??c l?p x?c nh?n thu?c t?nh."
