@@ -1,4 +1,4 @@
-round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+"round","lat","frame","box_id","class","tac_gia","nguoi_kiem","luot","ma_loi","muc","da_sua","nguon_loi","ghi_chu"
 1,L1,s01f08,6842,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam05 thấy thân và bánh bị dải cây phân cách che. ID 49 trong bản K1.
 1,L1,s01f08,6846,Car,Bình,Huyền,2,E8,nhe,co,PL,Tâm hộp trên làn bên kia trùng phần xe xanh gần hơn che phần lớn vùng chiếu ở cam05; cam06 cũng che. ID 53 trong bản K1.
 1,L1,s01f08,6847,Car,Bình,Huyền,2,E8,nhe,co,PL,Vùng chiếu bị xe ở làn gần hơn che phần lớn trên cam06. ID 54 trong bản K1.
