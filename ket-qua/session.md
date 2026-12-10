@@ -32,3 +32,5 @@ Tổng 301 cuboid trên 24 frame. Các task trên máy này đã sẵn sàng cho
 ## Chuyển L2 sang CVAT local của Nam để kiểm K1
 
 Nam tạo task `D14-DAY24-NFTK-L2-A` (ID 24) trên CVAT local 2.81.0 và nạp bản `r1_L2_T.csv` của Huyền. Bản xuất lại có 53 cuboid trên đúng sáu frame; lớp, hình học và `occluded` khớp bản của Huyền. CVAT cấp ID hộp mới khi nạp, nên `snapshots/r1_L2_T.csv` dùng ID của task 24 làm mốc nối audit K1. Bản CSV gốc của Huyền được giữ trong lịch sử Git trước lần chuyển này. Ngọc kiểm K2 của L2 trên cùng task 24 để giữ ID nhất quán.
+
+Nam kiểm K2 của L1 trên CVAT local task 25 sau khi Huyền hoàn tất K1. Task dùng đúng 6 frame L1 và 60 hộp. Nam xác nhận đã kiểm đủ các frame, không phát hiện lỗi và không sửa hộp. Snapshot K2 giữ ID chuẩn của snapshot K1 để audit và so sánh nối đúng; bản xuất thô theo ID task local lưu riêng trong `local/r1_L1_K2_task25.csv`.
