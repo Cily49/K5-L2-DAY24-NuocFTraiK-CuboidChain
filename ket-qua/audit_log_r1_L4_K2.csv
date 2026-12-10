@@ -1,0 +1,10 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s01f43,285,Car,Ngọc,Huyền,3,E4,chinh,co,PL,Cam01/cam03 thấy van mui cao có mảng quảng cáo đỏ và thân chở hàng cùng kiểu với #302. Đổi Car thành Truck. ID 285 trong bản K2.
+1,L4,s01f43,287,Pedestrian,Ngọc,Huyền,3,E8,nhe,co,PL,Cam01/cam07 thấy xe đạp đỗ phía trước che chân và hông người. ID 287 trong bản K2.
+1,L4,s01f43,407,Pedestrian,Ngọc,Huyền,3,E8,nhe,co,K1,Cam01/cam07 thấy các xe đạp đỗ che phần chân của người mặc áo đỏ. ID 407 trong bản K2.
+1,L4,s02f47,290,Car,Ngọc,Huyền,3,E8,nhe,co,PL,Cam09 thấy lan can che bánh và mép dưới thân xe đỏ. ID 290 trong bản K2.
+1,L4,s02f47,291,Car,Ngọc,Huyền,3,E8,nhe,co,PL,Cam03 thấy lan can che phần dưới cản trước và bánh xe trắng. ID 291 trong bản K2.
+1,L4,s03f08,,Car,Ngọc,Huyền,3,E5,nang,co,PL,"Cam09 thấy van trắng phía sau hai xe làn kề, cụm LiDAR mặt trước quanh y=23,7 m. Cuboid mới ID 410 trong bản K2."
+1,L4,s04f30,325,Car,Ngọc,Huyền,3,E8,nhe,co,PL,Cam03 thấy xe trắng gần hơn che một phần bên trái và phía dưới xe trắng xa. ID 325 trong bản K2.
+1,L4,s04f45,,Car,Ngọc,Huyền,3,E5,chinh,co,PL,"Cam03 thấy ô tô trắng ngược chiều sau lan can vàng, cụm LiDAR mặt gần quanh y=−40,1 m. Cuboid mới ID 411 trong bản K2."
+1,L4,s05f06,,Truck,Ngọc,Huyền,3,E5,chinh,co,PL,"Cam01/cam03 thấy van dịch vụ chở hàng tem đỏ cạnh làn phải, mặt đuôi LiDAR quanh y=−30,31 m. Cuboid mới ID 409 trong bản K2."
