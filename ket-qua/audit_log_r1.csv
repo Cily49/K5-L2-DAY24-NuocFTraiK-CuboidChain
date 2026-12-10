@@ -1,0 +1,105 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f08,6842,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam05 thấy thân và bánh bị dải cây phân cách che. ID 49 trong bản K1.
+1,L1,s01f08,6846,Car,Bình,Huyền,2,E8,nhe,co,PL,Tâm hộp trên làn bên kia trùng phần xe xanh gần hơn che phần lớn vùng chiếu ở cam05; cam06 cũng che. ID 53 trong bản K1.
+1,L1,s01f08,6847,Car,Bình,Huyền,2,E8,nhe,co,PL,Vùng chiếu bị xe ở làn gần hơn che phần lớn trên cam06. ID 54 trong bản K1.
+1,L1,s01f08,6853,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,Cam09 thấy thân cây và cọc chống tại vị trí hộp. LiDAR là một dải điểm đứng. ID 60 đã bỏ trên CVAT local.
+1,L1,s01f08,6855,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,Cam08 và cam07 chiếu hộp vào bụi cây; người ở cam08 lệch khỏi cụm điểm của hộp. ID 62 đã bỏ trên CVAT local.
+1,L1,s01f16,,Bus,Bình,Huyền,2,E5,chinh,co,PL,"Cam01/cam03 thấy xe buýt trắng đỏ. Mặt đuôi LiDAR tại y ≈ −23,7 m. Cuboid mới ID 359 trong bản K1."
+1,L1,s01f16,6864,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,Cam07 đặt hộp trong tán/luống cây; Side không thấy cụm điểm người và xe. ID 71 đã bỏ trên CVAT local.
+1,L1,s02f50,6870,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam03 và cam01 thấy vùng xe xa bị xe trắng gần hơn che. ID 77 trong bản K1.
+1,L1,s02f50,6871,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,Cam09 cho thấy hộp quây thân cây trắng. ID 78 đã bỏ trên CVAT local.
+1,L1,s02f50,6872,Car,Bình,Huyền,2,E6,chinh,co,PL,"Cam05 chiếu hộp lên thân cây và tán lá, không có thân xe. ID 79 đã bỏ trên CVAT local."
+1,L1,s02f50,6873,Car,Bình,Huyền,2,E6,chinh,co,PL,Cam07 cho thấy hộp phủ bụi cây sát thân cây trắng. ID 80 đã bỏ trên CVAT local.
+1,L1,s02f50,6874,Pedestrian,Bình,Huyền,2,E6,chinh,co,PL,Cam03 cho thấy hộp trùng cột cạnh lối đi. ID 81 đã bỏ trên CVAT local.
+1,L1,s02f50,6875,Car,Bình,Huyền,2,E6,chinh,co,PL,Cam07 cho thấy hộp phủ thân cây và bồn hoa. ID 82 đã bỏ trên CVAT local.
+1,L1,s02f50,6876,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,"Cam05 và cam09 cho thấy hộp ở phía sau lan can, trùng bụi cây. ID 83 đã bỏ trên CVAT local."
+1,L1,s03f51,6882,Car,Bình,Huyền,2,E6,chinh,co,PL,Cam06 và Top cho thấy cụm chạy dọc hàng cây trên dải phân cách. ID 89 đã bỏ trên CVAT local.
+1,L1,s03f51,6883,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,"Cam08 cho thấy hộp ở luống cây sau lan can, trùng cành cây. ID 90 đã bỏ trên CVAT local."
+1,L1,s03f51,6884,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,Cam07 và cam08 cho thấy hộp trùng cột biển chỉ đường. ID 91 đã bỏ trên CVAT local.
+1,L1,s03f51,6886,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam03 thấy một phần xe trắng phía trước bị SUV trắng gần hơn che. ID 93 trong bản K1.
+1,L1,s03f51,6887,Car,Bình,Huyền,2,E6,chinh,co,PL,"Cam09 và cam05 cho thấy hộp trên dải cây phân cách, Top bám dải cây. ID 94 đã bỏ trên CVAT local."
+1,L1,s03f51,6888,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,"Cam07 cho thấy hộp ở luống cây, tách khỏi người đạp xe gần hơn. ID 95 đã bỏ trên CVAT local."
+1,L1,s03f51,6889,Car,Bình,Huyền,2,E1,chinh,co,PL,Giỏ và tay lái hướng về bên trái cam07; mũi tên bản T ở phía phải. Đặt trục dọc theo đường. ID 96 trong bản K1.
+1,L1,s03f51,6889,Car,Bình,Huyền,2,E3,chinh,co,PL,"Cam07 đối chiếu người và xe đạp. Thu hộp còn 1,90 × 0,80 × 1,75 m. ID 96 trong bản K1."
+1,L1,s03f51,6889,Car,Bình,Huyền,2,E4,chinh,co,PL,"Cam07 thấy người đang đạp xe sau lan can, có giỏ phía đầu xe. Đổi Car thành Cyclist. ID 96 trong bản K1."
+1,L1,s03f51,6889,Car,Bình,Huyền,2,E7,chinh,co,PL,"Thân người tạo cụm LiDAR phía x ≈ −7,36 m; đưa tâm hộp từ x ≈ −9,20 m về cụm xe. ID 96 trong bản K1."
+1,L1,s03f51,6889,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam07 thấy lan can che phần lớn bánh và nửa dưới xe. ID 96 trong bản K1.
+1,L1,s04f07,,Bus,Bình,Huyền,2,E5,nang,co,PL,Cam01 và cam06 thấy thân xe buýt xanh sau xe tải và lan can. Cụm bên gần ở x ≈ 18 m. Cuboid mới ID 362 trong bản K1.
+1,L1,s04f07,6892,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam03 thấy lan can che bánh và phần dưới xe bạc. ID 99 trong bản K1.
+1,L1,s04f07,6893,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam05 thấy lan can che phần dưới và phần giữa thân xe. ID 100 trong bản K1.
+1,L1,s04f07,6896,Car,Bình,Huyền,2,E1,nang,co,PL,Cam08 thấy lưới tản nhiệt và đèn pha bên trái nhưng đầu hộp ở bên phải. Xoay yaw 180°. ID 103 trong bản K1.
+1,L1,s04f07,6896,Car,Bình,Huyền,2,E2,chinh,co,PL,"Side và điểm mặt đường sát bánh cho đáy xấp xỉ −1,80 m so với đáy ban đầu −1,44 m. Hạ hộp 0,36 m. ID 103 trong bản K1."
+1,L1,s04f07,6900,Car,Bình,Huyền,2,E1,nang,co,PL,Cam06 thấy mui cabin phía trái; mặt bên thùng có cụm LiDAR kéo dài theo y. Căn yaw dọc làn ngược chiều. ID 107 trong bản K1.
+1,L1,s04f07,6900,Car,Bình,Huyền,2,E3,chinh,co,PL,Cam06 cabin và thùng hàng vượt xa khung cũ; cụm thân dài dọc theo y. Mở hộp để ôm cả thùng. ID 107 trong bản K1.
+1,L1,s04f07,6900,Car,Bình,Huyền,2,E4,chinh,co,PL,Cam06 thấy cabin xanh và thùng hàng trắng liền phía sau. Đổi Car thành Truck. ID 107 trong bản K1.
+1,L1,s04f07,6900,Car,Bình,Huyền,2,E7,chinh,co,PL,"Cụm mặt gần của cả cabin và thùng ở x ≈ 11,8 m. Đặt tâm theo mặt bên và chiều dài toàn xe. ID 107 trong bản K1."
+1,L1,s04f07,6900,Car,Bình,Huyền,2,E8,nhe,co,PL,Lan can vàng cam06 che bánh và phần dưới cabin/thùng. ID 107 trong bản K1.
+1,L1,s04f07,6902,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam03 thấy bậc lan can che phần dưới xe đối diện. ID 109 trong bản K1.
+1,L1,s04f07,6903,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam09 thấy mũi xe đỏ bị xe trắng phía gần che một phần đáng kể. ID 110 trong bản K1.
+1,L1,s04f07,6904,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam03 thấy xe xám bên phải che một phần thân xe trắng. ID 111 trong bản K1.
+1,L1,s04f07,6905,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,Cam05 cho thấy hộp trùng trụ lan can vàng; Side là các dải lan can. ID 112 đã bỏ trên CVAT local.
+1,L1,s04f07,6906,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,Cam06 chiếu hộp vào bụi cây ngay sau lan can. Side có các dải ngang của lan can. ID 113 đã bỏ trên CVAT local.
+1,L1,s04f07,6910,Cyclist,Bình,Huyền,2,E6,chinh,co,PL,"Cam05 chiếu hộp vào các thanh lan can, Side không có cụm người/xe. ID 117 đã bỏ trên CVAT local."
+1,L1,s05f39,,Bus,Bình,Huyền,2,E5,nang,co,PL,"Cam01/cam03 thấy xe buýt màu be có quảng cáo xanh ở làn trái. Mặt đuôi LiDAR tại y ≈ −19,5 m. Cuboid mới ID 360 trong bản K1."
+1,L1,s05f39,,Car,Bình,Huyền,2,E5,nang,co,PL,"Cam01/cam03 thấy van xanh mui cao có kính hành khách; mặt đuôi LiDAR tại y ≈ −23,24 m. Cuboid mới ID 361 trong bản K1."
+1,L1,s05f39,6912,Car,Bình,Huyền,2,E8,nhe,co,PL,Cam06 thấy thân và các bánh bị hàng cây phân cách che. ID 119 trong bản K1.
+1,L1,s05f39,6915,Car,Bình,Huyền,2,E6,chinh,co,PL,Cam06 chiếu hộp vào bụi cây và thân cây. Top bám dải cây. ID 122 đã bỏ trên CVAT local.
+1,L1,s05f39,6916,Car,Bình,Huyền,2,E6,chinh,co,PL,Cam01/cam07 chiếu hộp qua luống cây về phía phải xe thật; hộp chỉ có cụm điểm rời. ID 123 đã bỏ trên CVAT local.
+1,L1,s05f39,6917,Car,Bình,Huyền,2,E6,chinh,co,PL,Cam03/cam07 chiếu hộp lên cột và tán cây phía trên xe trắng đã có hộp #6911; Side chứa cụm điểm cây. ID 124 đã bỏ trên CVAT local.
+1,L1,s05f39,6918,Car,Bình,Huyền,2,E6,chinh,co,PL,Cam06 chiếu hộp vào tán cây sau dải phân cách. ID 125 đã bỏ trên CVAT local.
+1,L2,s01f31,3344,Car,Huyền,Ngọc,3,E8,nhe,co,PL,"Cam09 chỉ thấy phần trên xe, hàng cây phân cách che phần dưới thân. ID 130 trong bản K2."
+1,L2,s01f31,3345,Truck,Huyền,Ngọc,3,E8,nhe,co,PL,Cam05/cam09 thấy thân xe tải bị thân cây và hàng bụi phía trước che. ID 132 trong bản K2.
+1,L2,s02f17,3366,Pedestrian,Huyền,Ngọc,3,E3,chinh,co,T,"Cam01/cam03/cam07 thấy rõ người đi bộ. Hộp 1,07 × 1,02 × 2,14 m rộng quá hai bên và cao quá đầu. Thu còn 0,57 × 0,56 × 1,75 m. ID 357 trong bản K2."
+1,L2,s03f34,3370,Pedestrian,Huyền,Ngọc,3,E2,chinh,co,T,"Cam01/cam07 thấy chân đang chạm mặt đường. LiDAR sát chân ở khoảng −1,75 m; đáy hộp cũ ở −2,19 m. Căn đáy tại −1,75 m. ID 358 trong bản K2."
+1,L2,s03f34,3370,Pedestrian,Huyền,Ngọc,3,E3,chinh,co,T,"Cam07 thấy hộp cao 1,95 m phủ xuống dưới chân. Giữ mép trên gần đầu và thu chiều cao còn 1,54 m. ID 358 trong bản K2."
+1,L2,s04f55,,Cyclist,Huyền,Ngọc,3,E5,chinh,co,PL,"Cam03 thấy người đội mũ trắng đang chạy xe máy làn phải. Cụm LiDAR quanh x=−5,3 m và y=−39 m, cách khoảng 40 m. Cuboid mới ID 412 trong bản K2."
+1,L2,s04f55,3373,Car,Huyền,Ngọc,3,E8,nhe,co,PL,Cam01 thấy xe đỏ ở làn gần che phần đầu và phần dưới van màu xám. ID 167 trong bản K2.
+1,L2,s04f55,3377,Car,Huyền,Ngọc,3,E8,nhe,co,PL,Cam09 thấy lan can vàng che bánh và phần dưới chiếc sedan đối diện. ID 171 trong bản K2.
+1,L2,s05f27,3391,Car,Huyền,Ngọc,3,E8,nhe,co,PL,Cam01/cam03/cam06 thấy tủ kỹ thuật và bụi che phần đầu và hông van trắng. ID 188 trong bản K2.
+1,L3,s01f51,3241,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 cho thấy xe sáng ở làn gần che một phần lớn xe xa. ID 194 trong bản K1.
+1,L3,s01f51,3243,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam05 thấy xe đen gần che phần trước và thân xe trắng. ID 196 trong bản K1.
+1,L3,s01f51,3244,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe trắng và xe đen gần che các cạnh và phần dưới của xe xám. ID 197 trong bản K1.
+1,L3,s01f51,3246,Pedestrian,Nam,Ngọc,2,E8,nhe,co,PL,Cam01/cam03 thấy bụi thấp che chân và phần dưới người ở cụm dừng chờ. ID 199 trong bản K1.
+1,L3,s01f51,3247,Cyclist,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy cây/bụi và người gần hơn che phần thân dưới người đi xe. ID 200 trong bản K1.
+1,L3,s01f51,3248,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe bạc làn gần che một phần lớn vùng chiếu của xe xa. ID 201 trong bản K1.
+1,L3,s01f51,3249,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe đen làn gần che mặt sau và sườn xe xa. ID 202 trong bản K1.
+1,L3,s01f51,3252,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam01/cam03 cho thấy xe trắng ở làn gần che nửa dưới van. ID 205 trong bản K1.
+1,L3,s01f51,3253,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 cho thấy phần lớn xe xa bị xe trắng sát camera che. ID 206 trong bản K1.
+1,L3,s01f51,3324,Pedestrian,Nam,Ngọc,2,E2,chinh,co,T,"Cam01/cam07 thấy thân dưới bị che bởi bãi xe. Đáy hộp cũ −0,71 m, vỉa cạnh người khoảng −1,32 m. ID 392 trong bản K1."
+1,L3,s01f51,3324,Pedestrian,Nam,Ngọc,2,E3,chinh,co,T,"Hộp cao 1,00 m chỉ bao phần thân đang thấy. Giữ cạnh trên theo đầu và mở chiều cao xuống mặt vỉa. ID 392 trong bản K1."
+1,L3,s01f51,3324,Pedestrian,Nam,Ngọc,2,E8,nhe,co,T,"Cam01 thấy thân cây che người, cam07 thấy xe đạp đỗ che phần dưới. ID 392 trong bản K1."
+1,L3,s01f51,3325,Cyclist,Nam,Ngọc,2,E8,nhe,co,T,Cam03 thấy bụi che bánh xe và chân người mặc đỏ. ID 393 trong bản K1.
+1,L3,s02f32,3256,Car,Nam,Ngọc,2,E2,chinh,co,PL,"LiDAR cạnh bánh trong khoảng −1,98 đến −1,95 m, đáy hộp cũ khoảng −1,60 m. Hạ đáy đến −1,97 m. ID 209 trong bản K1."
+1,L3,s02f32,3260,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 thấy xe trắng gần che vùng xe xa. ID 213 trong bản K1.
+1,L3,s03f20,3272,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam06 thấy xe sáng gần che phần đầu và thân xe xa. ID 225 trong bản K1.
+1,L3,s03f20,3276,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe trước che phần lớn xe ở xa. ID 229 trong bản K1.
+1,L3,s03f20,3286,Cyclist,Nam,Ngọc,2,E3,chinh,co,PL,"Sau khi đổi lớp, thu hộp về thân người đang đứng bằng hai ảnh camera. ID 239 trong bản K1."
+1,L3,s03f20,3286,Cyclist,Nam,Ngọc,2,E4,nang,co,PL,"Cam08/cam09 thấy người đứng bên cạnh xe đạp, tay giữ ghi đông và chân dưới đất. Đổi Cyclist thành Pedestrian. ID 239 trong bản K1."
+1,L3,s03f20,3286,Cyclist,Nam,Ngọc,2,E7,chinh,co,PL,"Cam09 đặt thân người về bên trái tâm hộp cũ. Cụm thân tập trung quanh x≈−9,09 m và y≈8,97 m. ID 239 trong bản K1."
+1,L3,s03f20,3288,Car,Nam,Ngọc,2,E2,chinh,co,PL,"Cam07 thấy mép dưới của hộp cũ cao hơn bánh van cam. Mặt đường sát xe khoảng −1,07 m, đáy cũ −0,60 m. ID 241 trong bản K1."
+1,L3,s03f20,3289,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 thấy xe đỏ gần hơn che phần lớn xe ở xa. ID 242 trong bản K1.
+1,L3,s03f20,3290,Car,Nam,Ngọc,2,E6,chinh,co,PL,Cam01 và cam07 cho thấy hộp nằm trên dải bụi đỏ và cọc. Cụm LiDAR chạy dọc bồn cây; các xe ở phía sau. ID 243 đã bỏ trên CVAT local.
+1,L3,s03f20,3329,Cyclist,Nam,Ngọc,2,E2,chinh,co,T,"Cam09 thấy hộp nổi trên xe của người mặc đỏ. Các điểm mặt đường sát xe gần −1,52 m, đáy cũ khoảng −0,66 m. ID 396 trong bản K1."
+1,L3,s04f12,3300,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam05/cam09 thấy lan can che bánh và phần dưới thân xe. ID 253 trong bản K1.
+1,L3,s04f12,3303,Car,Nam,Ngọc,2,E2,chinh,co,PL,"Mặt đường cạnh xe ở Side khoảng −1,84 m, đáy hộp cũ −1,54 m. Hạ hộp 0,31 m. ID 256 trong bản K1."
+1,L3,s04f12,3308,Car,Nam,Ngọc,2,E2,chinh,co,PL,"Lan can che phần dưới van trong cam06. Mặt đường LiDAR sát bánh ở −1,86 m, đáy cũ −1,49 m. Hạ đáy và giữ cạnh nóc. ID 261 trong bản K1."
+1,L3,s04f12,3308,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam06 thấy lan can che bánh và phần dưới van. ID 261 trong bản K1.
+1,L3,s05f21,3315,Car,Nam,Ngọc,2,E8,nhe,co,PL,"Cam06 thấy mái và kính xe phía sau bụi, phần lớn thân bị bụi che. ID 268 trong bản K1."
+1,L3,s05f21,3321,Truck,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 thấy xe đen gần hơn che phần dưới xe tải xanh. ID 274 trong bản K1.
+1,L3,s05f21,3339,Cyclist,Nam,Ngọc,2,E3,chinh,co,T,"Cam01/cam07 thấy một phần bánh và đuôi xe máy ngoài cạnh hộp dài 1,14 m. Mở chiều dài theo trục xe. ID 406 trong bản K1."
+1,L3,s01f51,392,Pedestrian,Nam,Nam,3,E8,nhe,khong,T,"Cam01/cam07: ng??i b? xe ??p v? th?n c?y che ph?n d??i; gi? h?p K1, x?c nh?n occluded."
+1,L3,s02f32,209,Car,Nam,Nam,3,E2,chinh,co,K1,"Side: ??y K1 ?1.966 m cao h?n m?t ???ng LiDAR li?n t?c kho?ng ?2.0 m; h? t?m z 0.30 m, gi? chi?u cao."
+1,L3,s03f20,241,Car,Nam,Nam,3,E2,chinh,co,K1,"Cam07/cam08 v? LiDAR: ??y K1 ?1.066 m, m?t ???ng kho?ng ?1.50 m; h? z 0.44 m."
+1,L3,s03f20,239,Pedestrian,Nam,Nam,3,E8,nhe,khong,K1,"Cam09/cam08: ng??i ??ng th?y r?, kh?ng th?y ph?n th?n b? v?t kh?c che ? c?c g?c n?y; gi? c? occluded K1, c?n ng??i ki?m ??c l?p x?c nh?n thu?c t?nh."
+1,L4,s03f08,302,Car,Ngọc,Bình,2,E4,chinh,co,PL,Van trắng có chữ dịch vụ chở hàng và chuyển nhà ở cam01 và cam03; đổi Car thành Truck theo R-NFTK-05
+1,L4,s01f43,,Pedestrian,Ngọc,Bình,2,E5,nang,co,PL,"Người áo đen đứng cạnh bãi xe đạp công cộng ở cam01 và cam07; cụm LiDAR cao 1,62 m tại x=-9,8 y=-10,2, cách 14 m"
+1,L4,s01f43,,Pedestrian,Ngọc,Bình,2,E5,nang,co,PL,"Người áo đỏ cạnh xe đạp vàng ở cam01 và cam07; cụm LiDAR cao 1,62 m tại x=-10,6 y=-9,4, cách 14 m; đứng hay đang cưỡi chưa rõ nên chuyển phân xử lớp"
+1,L4,s01f43,285,Car,Ngọc,Huyền,3,E4,chinh,co,PL,Cam01/cam03 thấy van mui cao có mảng quảng cáo đỏ và thân chở hàng cùng kiểu với #302. Đổi Car thành Truck. ID 285 trong bản K2.
+1,L4,s01f43,287,Pedestrian,Ngọc,Huyền,3,E8,nhe,co,PL,Cam01/cam07 thấy xe đạp đỗ phía trước che chân và hông người. ID 287 trong bản K2.
+1,L4,s01f43,407,Pedestrian,Ngọc,Huyền,3,E8,nhe,co,K1,Cam01/cam07 thấy các xe đạp đỗ che phần chân của người mặc áo đỏ. ID 407 trong bản K2.
+1,L4,s02f47,290,Car,Ngọc,Huyền,3,E8,nhe,co,PL,Cam09 thấy lan can che bánh và mép dưới thân xe đỏ. ID 290 trong bản K2.
+1,L4,s02f47,291,Car,Ngọc,Huyền,3,E8,nhe,co,PL,Cam03 thấy lan can che phần dưới cản trước và bánh xe trắng. ID 291 trong bản K2.
+1,L4,s03f08,,Car,Ngọc,Huyền,3,E5,nang,co,PL,"Cam09 thấy van trắng phía sau hai xe làn kề, cụm LiDAR mặt trước quanh y=23,7 m. Cuboid mới ID 410 trong bản K2."
+1,L4,s04f30,325,Car,Ngọc,Huyền,3,E8,nhe,co,PL,Cam03 thấy xe trắng gần hơn che một phần bên trái và phía dưới xe trắng xa. ID 325 trong bản K2.
+1,L4,s04f45,,Car,Ngọc,Huyền,3,E5,chinh,co,PL,"Cam03 thấy ô tô trắng ngược chiều sau lan can vàng, cụm LiDAR mặt gần quanh y=−40,1 m. Cuboid mới ID 411 trong bản K2."
+1,L4,s05f06,,Truck,Ngọc,Huyền,3,E5,chinh,co,PL,"Cam01/cam03 thấy van dịch vụ chở hàng tem đỏ cạnh làn phải, mặt đuôi LiDAR quanh y=−30,31 m. Cuboid mới ID 409 trong bản K2."

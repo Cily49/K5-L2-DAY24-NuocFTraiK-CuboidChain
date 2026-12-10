@@ -1,0 +1,6 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L4,s05f06,344,Car,Ngọc,Bình,3,E2,chinh,co,PL,"Cam thấy bánh SUV đen dưới đáy hộp. Mặt đường quanh xe −1,87 m, đáy cũ −1,52 m (nổi 0,35 m). Hạ đáy về mặt đường.",khong
+2,L4,s05f06,344,Car,Ngọc,Bình,3,E3,chinh,co,PL,"LiDAR thân xe từ −1,85 đến −0,08 m, SUV cao khoảng 1,79 m; hộp cao 1,44 m (thấp hơn 24%, vượt ±5%). Cao 1,79 m.",khong
+2,L4,s05f06,342,Car,Ngọc,Bình,3,E3,chinh,co,PL,"Hai camera thấy MPV Buick bạc, đáy hộp nổi trên bánh. LiDAR từ mặt đường −1,74 đến nóc 0,04 m, cao 1,77 m; hộp 1,51 m (thấp hơn 17%). Hạ đáy về −1,74 m, cao 1,77 m.",khong
+2,L4,s03f08,307,Truck,Ngọc,Bình,3,E3,chinh,co,PL,"Hai camera thấy khung lồng thùng xe tải nhỏ cao hơn cạnh trên hộp. LiDAR từ −1,97 đến 0,09 m; hộp cao 1,53 m (thấp hơn khoảng 33%). Hạ đáy về −1,95 m, cao 2,04 m.",khong
+2,L4,s04f45,332,Car,Ngọc,Bình,3,E3,chinh,co,PL,"Camera thấy bánh xe xám dưới đáy hộp. Mặt đường −1,89 m, đáy cũ −1,59 m; LiDAR thân xe đến −0,17 m, cao 1,72 m; hộp 1,55 m (thấp hơn 11%). Hạ đáy, cao 1,72 m.",khong

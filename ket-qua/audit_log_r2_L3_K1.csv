@@ -1,0 +1,6 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L3,s02f32,209,Car,Nam,Bình,2,E3,chinh,co,T,"Cam05/cam09 thấy nóc SUV trắng cao hơn cạnh trên hộp. LiDAR từ mặt đường −1,97 đến nóc −0,21 m, hộp cao 1,43 m (thấp hơn 23%). Lỗi từ lần hạ đáy ở K1 vòng 1, bản T vòng 2 chưa sửa. Giữ đáy, cao 1,76 m.",khong
+2,L3,s04f12,256,Car,Nam,Bình,2,E3,chinh,co,T,"Cam01/cam03 thấy nóc xe xám cao hơn hộp. LiDAR từ −1,83 đến −0,08 m, hộp cao 1,57 m (thấp hơn 11%, vượt ±5%). Giữ đáy, cao 1,75 m.",khong
+2,L3,s03f20,237,Cyclist,Nam,Bình,2,E2,chinh,co,PL,"Cam09 thấy bánh trước dưới đáy hộp. Mặt đường quanh xe −1,51 m, đáy cũ −1,20 m. Hạ đáy về mặt đường.",co
+2,L3,s03f20,237,Cyclist,Nam,Bình,2,E3,chinh,co,PL,"Cụm LiDAR dài 1,65 m theo trục xe đạp, hộp dài 1,22 m; người cao 1,78 m. Dài 1,70 m, cao 1,78 m.",co
+2,L3,s04f12,,Cyclist,Nam,Bình,2,E5,nang,co,PL,"Cam06 thấy người đội mũ bảo hiểm đi xe máy sau lan can vàng. Cụm LiDAR 108 điểm quanh x=19,5 y=−10,6 m, cách 22,6 m. Thêm hộp ID 407, occluded.",khong
