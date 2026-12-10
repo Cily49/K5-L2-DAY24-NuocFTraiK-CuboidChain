@@ -1,0 +1,2 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L4,s01f43,279,Car,Ngọc,Huyền,2,E8,nhe,co,PL,Cam01/cam03: xe trắng ở làn gần che một phần sườn và phần dưới xe đen. Bật occluded.,khong

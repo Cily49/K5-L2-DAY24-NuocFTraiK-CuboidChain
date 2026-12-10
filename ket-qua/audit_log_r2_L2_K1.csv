@@ -1,0 +1,2 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L2,s02f17,143,Car,Huyền,Ngọc,2,E8,nhe,co,PL,Cam09: lan can che phần dưới thân và bánh của xe tối màu ở làn đối diện. Bật occluded.,khong
