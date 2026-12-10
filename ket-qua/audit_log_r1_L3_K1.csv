@@ -1,0 +1,32 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L3,s01f51,3241,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 cho thấy xe sáng ở làn gần che một phần lớn xe xa. ID 194 trong bản K1.
+1,L3,s01f51,3243,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam05 thấy xe đen gần che phần trước và thân xe trắng. ID 196 trong bản K1.
+1,L3,s01f51,3244,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe trắng và xe đen gần che các cạnh và phần dưới của xe xám. ID 197 trong bản K1.
+1,L3,s01f51,3246,Pedestrian,Nam,Ngọc,2,E8,nhe,co,PL,Cam01/cam03 thấy bụi thấp che chân và phần dưới người ở cụm dừng chờ. ID 199 trong bản K1.
+1,L3,s01f51,3247,Cyclist,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy cây/bụi và người gần hơn che phần thân dưới người đi xe. ID 200 trong bản K1.
+1,L3,s01f51,3248,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe bạc làn gần che một phần lớn vùng chiếu của xe xa. ID 201 trong bản K1.
+1,L3,s01f51,3249,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe đen làn gần che mặt sau và sườn xe xa. ID 202 trong bản K1.
+1,L3,s01f51,3252,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam01/cam03 cho thấy xe trắng ở làn gần che nửa dưới van. ID 205 trong bản K1.
+1,L3,s01f51,3253,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 cho thấy phần lớn xe xa bị xe trắng sát camera che. ID 206 trong bản K1.
+1,L3,s01f51,3324,Pedestrian,Nam,Ngọc,2,E2,chinh,co,T,"Cam01/cam07 thấy thân dưới bị che bởi bãi xe. Đáy hộp cũ −0,71 m, vỉa cạnh người khoảng −1,32 m. ID 392 trong bản K1."
+1,L3,s01f51,3324,Pedestrian,Nam,Ngọc,2,E3,chinh,co,T,"Hộp cao 1,00 m chỉ bao phần thân đang thấy. Giữ cạnh trên theo đầu và mở chiều cao xuống mặt vỉa. ID 392 trong bản K1."
+1,L3,s01f51,3324,Pedestrian,Nam,Ngọc,2,E8,nhe,co,T,"Cam01 thấy thân cây che người, cam07 thấy xe đạp đỗ che phần dưới. ID 392 trong bản K1."
+1,L3,s01f51,3325,Cyclist,Nam,Ngọc,2,E8,nhe,co,T,Cam03 thấy bụi che bánh xe và chân người mặc đỏ. ID 393 trong bản K1.
+1,L3,s02f32,3256,Car,Nam,Ngọc,2,E2,chinh,co,PL,"LiDAR cạnh bánh trong khoảng −1,98 đến −1,95 m, đáy hộp cũ khoảng −1,60 m. Hạ đáy đến −1,97 m. ID 209 trong bản K1."
+1,L3,s02f32,3260,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 thấy xe trắng gần che vùng xe xa. ID 213 trong bản K1.
+1,L3,s03f20,3272,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam06 thấy xe sáng gần che phần đầu và thân xe xa. ID 225 trong bản K1.
+1,L3,s03f20,3276,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam03 thấy xe trước che phần lớn xe ở xa. ID 229 trong bản K1.
+1,L3,s03f20,3286,Cyclist,Nam,Ngọc,2,E3,chinh,co,PL,"Sau khi đổi lớp, thu hộp về thân người đang đứng bằng hai ảnh camera. ID 239 trong bản K1."
+1,L3,s03f20,3286,Cyclist,Nam,Ngọc,2,E4,nang,co,PL,"Cam08/cam09 thấy người đứng bên cạnh xe đạp, tay giữ ghi đông và chân dưới đất. Đổi Cyclist thành Pedestrian. ID 239 trong bản K1."
+1,L3,s03f20,3286,Cyclist,Nam,Ngọc,2,E7,chinh,co,PL,"Cam09 đặt thân người về bên trái tâm hộp cũ. Cụm thân tập trung quanh x≈−9,09 m và y≈8,97 m. ID 239 trong bản K1."
+1,L3,s03f20,3288,Car,Nam,Ngọc,2,E2,chinh,co,PL,"Cam07 thấy mép dưới của hộp cũ cao hơn bánh van cam. Mặt đường sát xe khoảng −1,07 m, đáy cũ −0,60 m. ID 241 trong bản K1."
+1,L3,s03f20,3289,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 thấy xe đỏ gần hơn che phần lớn xe ở xa. ID 242 trong bản K1.
+1,L3,s03f20,3290,Car,Nam,Ngọc,2,E6,chinh,co,PL,Cam01 và cam07 cho thấy hộp nằm trên dải bụi đỏ và cọc. Cụm LiDAR chạy dọc bồn cây; các xe ở phía sau. ID 243 đã bỏ trên CVAT local.
+1,L3,s03f20,3329,Cyclist,Nam,Ngọc,2,E2,chinh,co,T,"Cam09 thấy hộp nổi trên xe của người mặc đỏ. Các điểm mặt đường sát xe gần −1,52 m, đáy cũ khoảng −0,66 m. ID 396 trong bản K1."
+1,L3,s04f12,3300,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam05/cam09 thấy lan can che bánh và phần dưới thân xe. ID 253 trong bản K1.
+1,L3,s04f12,3303,Car,Nam,Ngọc,2,E2,chinh,co,PL,"Mặt đường cạnh xe ở Side khoảng −1,84 m, đáy hộp cũ −1,54 m. Hạ hộp 0,31 m. ID 256 trong bản K1."
+1,L3,s04f12,3308,Car,Nam,Ngọc,2,E2,chinh,co,PL,"Lan can che phần dưới van trong cam06. Mặt đường LiDAR sát bánh ở −1,86 m, đáy cũ −1,49 m. Hạ đáy và giữ cạnh nóc. ID 261 trong bản K1."
+1,L3,s04f12,3308,Car,Nam,Ngọc,2,E8,nhe,co,PL,Cam06 thấy lan can che bánh và phần dưới van. ID 261 trong bản K1.
+1,L3,s05f21,3315,Car,Nam,Ngọc,2,E8,nhe,co,PL,"Cam06 thấy mái và kính xe phía sau bụi, phần lớn thân bị bụi che. ID 268 trong bản K1."
+1,L3,s05f21,3321,Truck,Nam,Ngọc,2,E8,nhe,co,PL,Cam09 thấy xe đen gần hơn che phần dưới xe tải xanh. ID 274 trong bản K1.
+1,L3,s05f21,3339,Cyclist,Nam,Ngọc,2,E3,chinh,co,T,"Cam01/cam07 thấy một phần bánh và đuôi xe máy ngoài cạnh hộp dài 1,14 m. Mở chiều dài theo trục xe. ID 406 trong bản K1."
