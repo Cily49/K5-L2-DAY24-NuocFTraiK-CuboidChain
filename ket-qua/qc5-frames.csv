@@ -1,0 +1,25 @@
+﻿lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f08,QC5-E5-L1-s01f08-01,da_xac_minh_chua_sua,Cyclist,15.03,E5,nang,R-NFTK-02;R-NFTK-05,cam07/cam08; ket-qua/audit_log_r2_L1_K1.csv; ket-qua/audit_log_r2_L1_K2.csv; ket-qua/L1_K1_r2.md,Nam,Huyền,"Cùng một ca qua K1 và K2: người áo xanh ba lô đỏ đang cưỡi xe sau hàng cây, chưa có cuboid. Cự ly 15.03 m là ước tính từ vùng x≈-15,y≈-1 m do tác giả chỉ ra, chưa phải tọa độ cuboid đã đo. LiDAR chưa tách được đáy/biên để sửa."
+L1,s01f16,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L1_review/s01f16_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L1,s02f50,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L1_review/s02f50_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L1,s03f51,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L1_review/s03f51_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L1,s04f07,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L1_review/s04f07_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L1,s05f39,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L1_review/s05f39_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L2,s01f31,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L2_review/s01f31_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L2,s02f01,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L2_review/s02f01_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L2,s02f17,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L2_review/s02f17_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L2,s03f34,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L2_review/s03f34_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L2,s04f55,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L2_review/s04f55_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L2,s05f27,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L2_review/s05f27_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L3,s01f51,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L3_K2_review/s01f51_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L3,s02f32,QC5-PENDING-L3-s02f32-01,cho_xac_minh_E5,Cyclist,,E5,,R-NFTK-02,cam01/cam03; local/L3_K2_review/s02f32_overview.jpg,Nam,,"Cam03 có người đi xe máy bên phải xe đen nhưng chưa xác định được khoảng cách và cụm LiDAR, nên chưa tính là E5 xác minh."
+L3,s03f20,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L3_K2_review/s03f20_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L3,s03f37,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L3_K2_review/s03f37_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L3,s04f12,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L3_K2_review/s04f12_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L3,s05f21,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L3_K2_review/s05f21_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L4,s01f43,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L4_K2_review/s01f43_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L4,s02f47,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L4_K2_review/s02f47_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L4,s03f08,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L4_K2_review/s03f08_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L4,s04f45,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L4_K2_review/s04f45_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L4,s04f30,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L4_K2_review/s04f30_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.
+L4,s05f06,,da_quet_khong_thay_E5_moi,,,,,,camera nhiều góc + BEV/LiDAR 50 m; local/L4_K2_review/s05f06_overview.jpg,Nam,,Đã xem frame; chưa thấy ca thiếu hộp mới đủ bằng chứng.

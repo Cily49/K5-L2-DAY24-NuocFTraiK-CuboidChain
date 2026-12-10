@@ -1,0 +1,61 @@
+﻿qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC5-001,L1,s01f08,49,Car,26.12,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-002,L1,s01f08,53,Car,18.23,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-003,L1,s01f08,55,Car,19.45,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-004,L1,s01f08,59,Car,17.66,cho_phan_xu,,,R-NFTK-02,yes,Vùng hộp trên cam01/cam03 bị hàng cây che; mặt cắt LiDAR lẫn cây. Chưa đủ bằng chứng xác nhận hoặc bác vật Car; cần phân xử E6/E8.
+QC5-005,L1,s01f16,63,Car,10.00,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-006,L1,s01f16,64,Car,18.09,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-007,L1,s02f50,72,Car,10.07,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-008,L1,s02f50,73,Car,22.54,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-009,L1,s03f51,87,Car,14.62,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-010,L1,s03f51,96,Cyclist,8.23,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-011,L1,s04f07,100,Car,17.23,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-012,L1,s04f07,103,Car,5.03,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-013,L1,s04f07,104,Car,24.23,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-014,L1,s05f39,119,Car,14.76,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-015,L1,s05f39,360,Bus,25.50,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-016,L2,s01f31,126,Car,10.17,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-017,L2,s01f31,127,Car,16.79,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-018,L2,s02f01,135,Car,16.30,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-019,L2,s02f01,136,Car,29.74,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-020,L2,s02f17,143,Car,11.25,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-021,L2,s02f17,145,Car,5.27,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-022,L2,s02f17,149,Car,18.63,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-023,L2,s02f17,155,Car,29.04,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-024,L2,s03f34,158,Car,4.84,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-025,L2,s03f34,358,Pedestrian,10.69,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-026,L2,s04f55,165,Car,10.64,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-027,L2,s04f55,166,Car,15.18,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-028,L2,s04f55,170,Car,5.67,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-029,L2,s05f27,173,Car,8.29,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-030,L2,s05f27,178,Car,12.51,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-031,L3,s01f51,192,Car,16.16,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-032,L3,s01f51,197,Car,22.28,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-033,L3,s01f51,202,Car,29.29,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-034,L3,s02f32,207,Car,29.05,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-035,L3,s02f32,208,Car,19.00,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-036,L3,s03f20,226,Car,27.43,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-037,L3,s03f20,231,Car,24.24,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-038,L3,s03f20,236,Car,17.38,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-039,L3,s03f37,246,Cyclist,14.12,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-040,L3,s03f37,247,Car,24.53,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-041,L3,s04f12,254,Car,9.41,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-042,L3,s04f12,256,Car,11.87,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-043,L3,s04f12,407,Cyclist,22.17,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-044,L3,s05f21,268,Car,17.54,cho_phan_xu,,,R-NFTK-02,yes,Hộp chiếu vào bụi cây trên cam06; LiDAR có cụm dạng xe nhưng vật bị che. Chưa đủ bằng chứng kết luận hình học; cần phân xử E6/E8.
+QC5-045,L3,s05f21,406,Cyclist,21.97,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-046,L4,s01f43,288,Cyclist,22.15,cho_phan_xu,,,R-NFTK-02,yes,Người/xe trong vùng cây ở cam08/cam09 bị che; LiDAR thưa. Chưa đủ bằng chứng chốt lớp Cyclist và hình học.
+QC5-047,L4,s01f43,350,Cyclist,10.79,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-048,L4,s01f43,407,Pedestrian,14.14,cho_phan_xu,,,R-NFTK-05,yes,Người áo đỏ cạnh xe đạp công cộng ở cam01/cam07; chưa rõ đang cưỡi hay đứng dựa xe. Phân xử Pedestrian/Cyclist theo R-NFTK-05.
+QC5-049,L4,s02f47,289,Car,22.34,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-050,L4,s02f47,293,Car,19.64,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-051,L4,s03f08,302,Truck,11.79,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-052,L4,s03f08,303,Car,10.18,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-053,L4,s03f08,352,Cyclist,10.19,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-054,L4,s03f08,410,Car,25.98,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-055,L4,s04f30,319,Car,14.94,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-056,L4,s04f30,328,Car,20.35,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-057,L4,s04f45,331,Car,26.60,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-058,L4,s04f45,332,Car,23.69,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-059,L4,s05f06,339,Car,28.21,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
+QC5-060,L4,s05f06,344,Car,10.68,dat,,,,no,Đã xem ảnh chiếu camera và mặt cắt LiDAR; chưa thấy sai lệch rõ trên hộp này.
