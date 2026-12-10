@@ -1,6 +1,7 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
 2,L1,s05f39,361,Car,Bình,Nam,2,E4,chinh,co,PL,"Cam01/cam03: van xanh có thân cao và khoang sau kín, không thấy cửa sổ hành khách. Đổi Car thành Truck theo R-NFTK-05; giữ hình học và ID #361.",khong
 2,L1,s01f08,,Cyclist,Bình,Nam,2,E5,nang,khong,PL,Cam07/cam08 xác nhận người áo xanh đeo ba lô đỏ đang cưỡi xe sau hàng cây bên phải. Cây che gần hết xe và LiDAR không tách được biên/đáy để đặt cuboid tin cậy; chuyển K2 Huyền phân xử vị trí 3D.,khong
+2,L1,s01f08,,Cyclist,Bình,Huyền,3,E5,nang,khong,PL,"Phân xử offline: cam07 thấy người áo xanh đeo ba lô đỏ đang ngồi và cầm tay lái; cam08 xác nhận cùng người sau hàng cây. Theo R-NFTK-05, lớp là Cyclist. Chiếu LiDAR lên hai camera: điểm ở vùng nghi ngờ lẫn với tán cây và các bề mặt ở nhiều độ sâu. Chưa tách được biên xe và đáy để dựng cuboid tin cậy. Giữ E5 chưa sửa, chuyển QC5 phân xử. Đây là cùng ca s01f08 đã ghi ở K1.",khong
 2,L2,s02f17,143,Car,Huyền,Ngọc,2,E8,nhe,co,PL,Cam09: lan can che phần dưới thân và bánh của xe tối màu ở làn đối diện. Bật occluded.,khong
 2,L3,s02f32,209,Car,Nam,Bình,2,E3,chinh,co,T,"Cam05/cam09 thấy nóc SUV trắng cao hơn cạnh trên hộp. LiDAR từ mặt đường −1,97 đến nóc −0,21 m, hộp cao 1,43 m (thấp hơn 23%). Lỗi từ lần hạ đáy ở K1 vòng 1, bản T vòng 2 chưa sửa. Giữ đáy, cao 1,76 m.",khong
 2,L3,s04f12,256,Car,Nam,Bình,2,E3,chinh,co,T,"Cam01/cam03 thấy nóc xe xám cao hơn hộp. LiDAR từ −1,83 đến −0,08 m, hộp cao 1,57 m (thấp hơn 11%, vượt ±5%). Giữ đáy, cao 1,75 m.",khong
