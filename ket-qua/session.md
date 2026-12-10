@@ -40,3 +40,8 @@ Nam kiểm K2 của L1 trên CVAT local task 25 sau khi Huyền hoàn tất K1. 
 CVAT local task 23 là bản T L3 (86 hộp), không phải K1. Đã tạo task 26 `D14-DAY24-NFTK-L3K2-A` trên CVAT local từ Data-VF, nạp snapshot `r1_L3_K1.csv` (84 cuboid, 6 frame) để làm đầu vào K2. Task 26 cần được kiểm trực tiếp đủ sáu frame trước khi xuất K2 và audit; chưa ghi kết quả K2 khi chưa hoàn tất kiểm bằng camera/LiDAR.
 
 Guideline v1 và form CR áp dụng Đơn A: phạm vi 30 m, dung sai kích thước ±5% cho Car/Truck/Bus và ±10% cho Pedestrian/Cyclist. Đơn B không áp dụng. ĐX-02 và ĐX-03 được ghi chờ duyệt, không áp dụng ở vòng 2.
+
+
+## L3 ? t?c gi? v?ng 2 c?a Nam
+
+Nam r? snapshot K2 v?ng 1 tr?n CVAT local task 26 theo guideline v1, ??i chi?u ?? s?u frame v?i camera v? LiDAR. Gi? 84 h?p; s?a c? `occluded` cho `s03f20 #228` v? xe b? ph??ng ti?n kh?c che m?t ph?n r? tr?n camera. Theo ph?m vi 30 m c?a v1, ?? lo?i 29 h?p ngo?i ph?m vi. Snapshot l??t t?c gi? v?ng 2: `snapshots/r2_L3_T.csv` (55 h?p tr?n s?u frame, c?ng ID chu?n K2). Ch?a c? ch?nh s?a h?nh h?c/l?p n?o ?? b?ng ch?ng ?? thay ??i th?m.
