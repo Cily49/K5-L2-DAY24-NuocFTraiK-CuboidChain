@@ -5,7 +5,7 @@
 | Luật | Mã | Điều kiện gắn cờ và điểm cần đối chiếu |
 | --- | --- | --- |
 | R_DAY | E2 | Khoảng cách từ đáy hộp tới nền địa phương >0,30 m, khi vùng lân cận có đủ điểm để ước lượng nền. Đường dốc hoặc vỉa hè cần xem ở Side. |
-| R_SIZE | E3 | Có chiều ra ngoài khoảng chuẩn của lớp sau khi nới biên 15%. Xe đặc chủng có thể hợp lệ. |
+| R_SIZE | E3 | Sàng lọc hộp ngoài khoảng chuẩn của lớp, với biên ±5% cho Car/Truck/Bus và ±10% cho Pedestrian/Cyclist theo Đơn A. Đây là cờ để người kiểm đối chiếu kích thước với vật trên camera/LiDAR, không tự kết luận vật sai kích thước chỉ từ khoảng lớp. Xe đặc chủng có thể hợp lệ. |
 | R_PTS | E6 | Dưới 5 điểm LiDAR trong hộp. Mở camera để phân biệt hộp ma với vật thật bị che hoặc ở xa. |
 | R_TRUC_DIEM | E1 | Hộp phương tiện thấy rõ có ít nhất 25 điểm thân. Trục chính của cụm điểm thu được qua PCA lệch trục hộp >30°. Chỉ đo theo trục, phải xem camera để xác định đầu và đuôi. |
 | R_HOP_TRUNG | E6 | Hai hộp cùng lớp có BEV-IoU >0,30 và chồng theo z ít nhất 50% chiều cao hộp thấp hơn. Dùng ID lớn hơn theo thứ tự chuỗi làm khóa cờ. Chọn giữ hộp nào sau khi xem ảnh. |

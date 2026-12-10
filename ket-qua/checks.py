@@ -22,6 +22,14 @@ SIZES = {
     "Cyclist": ((1.6, 3.5), (0.5, 1.5), (1.4, 2.0)),
     "Pedestrian": ((0.3, 0.9), (0.3, 0.9), (0.9, 1.95)),
 }
+SIZE_TOLERANCE = {
+    "Car": 0.05,
+    "Truck": 0.05,
+    "Bus": 0.05,
+    "Pedestrian": 0.10,
+    "Cyclist": 0.10,
+}
+MAX_LABEL_RANGE_M = 30.0
 
 
 class Context:
@@ -53,7 +61,9 @@ class Context:
         return ground
 
     def size_range(self, cls):
-        return tuple((low * 0.85, high * 1.15) for low, high in SIZES[cls])
+        tolerance = SIZE_TOLERANCE[cls]
+        return tuple((low * (1 - tolerance), high * (1 + tolerance))
+                     for low, high in SIZES[cls])
 
     def neighbors(self, box, radius):
         return [other for other in self.boxes if other["id"] != box["id"]
@@ -144,7 +154,7 @@ def load_snapshot(path):
                     or row["occluded"] not in {"0", "1"}):
                 raise ValueError(f"{path}:{reader.line_num}: hộp không hợp lệ hoặc trùng ID")
             seen.add(key)
-            if math.hypot(box["x"], box["y"]) <= 50:
+            if math.hypot(box["x"], box["y"]) <= MAX_LABEL_RANGE_M:
                 boxes.setdefault(f, []).append(dict(box, frame=f, id=ident, cls=row["class"],
                                                     occluded=row["occluded"] == "1"))
     return boxes
