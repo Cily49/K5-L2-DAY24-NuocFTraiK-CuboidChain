@@ -1,23 +1,22 @@
 # TEAM · Day 24
 
-- Mã nhóm:
-- Lớp:
+- Nhóm Nước F Trái K · L2
+- [Fork nhóm](https://github.com/Cily49/K5-L2-DAY24-NuocFTraiK-CuboidChain)
 
-Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
+Phân công dự kiến theo bốn thành viên Day 23. Mỗi phần việc nhận sáu frame. Vòng 2 giữ tác giả và đổi chỗ K1/K2.
 
 | Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
 | --- | --- | --- | --- | --- | --- |
-| L1 | | | | | |
-| L2 | | | | | |
-| L3 | | | | | |
-| L4 | | | | | |
-| L5 nếu có | | | | | |
+| L1 | Bình | Huyền | Nam | Nam | Huyền |
+| L2 | Huyền | Nam | Ngọc | Ngọc | Nam |
+| L3 | Nam | Ngọc | Bình | Bình | Ngọc |
+| L4 | Ngọc | Bình | Huyền | Huyền | Bình |
 
 | Trách nhiệm | Thành viên |
 | --- | --- |
-| Guideline và mã lỗi | |
-| Gom audit và snapshot | |
-| Sprint script | |
-| Nghiệm thu QC 5 | |
+| Guideline và mã lỗi | Huyền |
+| Gom audit và snapshot | Bình |
+| Sprint script | Ngọc |
+| Nghiệm thu QC 5 | Nam |
 
-Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm.
+Bí danh Bình, Huyền, Nam và Ngọc lần lượt là Lê Tiến Bình, Trần Thu Huyền, Ninh Hải Nam và Chu Tuấn Ngọc.
