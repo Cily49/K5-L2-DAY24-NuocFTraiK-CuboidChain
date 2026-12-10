@@ -28,3 +28,7 @@ PointPillars chạy trên 24 frame tự chọn với cấu hình Day 14. Đã đ
 | L4 | Ngọc | 5 | 6 | 73 |
 
 Tổng 301 cuboid trên 24 frame. Các task trên máy này đã sẵn sàng cho lượt tác giả.
+
+## Chuyển L2 sang CVAT local của Nam để kiểm K1
+
+Nam tạo task `D14-DAY24-NFTK-L2-A` (ID 24) trên CVAT local 2.81.0 và nạp bản `r1_L2_T.csv` của Huyền. Bản xuất lại có 53 cuboid trên đúng sáu frame; lớp, hình học và `occluded` khớp bản của Huyền. CVAT cấp ID hộp mới khi nạp, nên `snapshots/r1_L2_T.csv` dùng ID của task 24 làm mốc nối audit K1. Bản CSV gốc của Huyền được giữ trong lịch sử Git trước lần chuyển này. Ngọc kiểm K2 của L2 trên cùng task 24 để giữ ID nhất quán.
