@@ -45,3 +45,7 @@ Guideline v1 và form CR áp dụng Đơn A: phạm vi 30 m, dung sai kích thư
 ## L3 ? t?c gi? v?ng 2 c?a Nam
 
 Nam r? snapshot K2 v?ng 1 tr?n CVAT local task 26 theo guideline v1, ??i chi?u ?? s?u frame v?i camera v? LiDAR. Gi? 84 h?p; s?a c? `occluded` cho `s03f20 #228` v? xe b? ph??ng ti?n kh?c che m?t ph?n r? tr?n camera. Theo ph?m vi 30 m c?a v1, ?? lo?i 29 h?p ngo?i ph?m vi. Snapshot l??t t?c gi? v?ng 2: `snapshots/r2_L3_T.csv` (55 h?p tr?n s?u frame, c?ng ID chu?n K2). Ch?a c? ch?nh s?a h?nh h?c/l?p n?o ?? b?ng ch?ng ?? thay ??i th?m.
+
+## L2 K2 vòng 2 của Nam
+
+Nam kiểm đủ sáu frame trên CVAT local task 24 từ snapshot r2_L2_K1.csv. Giữ 36 cuboid; đã rà các cờ checks.py và trường hợp người/xe bằng camera và LiDAR. Sáu cờ còn lại đều có lý do giữ được ghi trong L2_K2_r2.md; không phát hiện lỗi nhãn mới. Snapshot K2 r2_L2_K2.csv khớp K1 và giữ ID chuẩn để nối audit. Nhật ký K2 chỉ có hàng tiêu đề.
