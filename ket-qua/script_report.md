@@ -37,17 +37,40 @@ Checker sinh **174 cờ**, trong đó **11 cờ khớp audit**. Recall theo audi
 
 Precision là cận dưới vì audit có thể bỏ sót lỗi. Trong 163 cờ chưa khớp có 97 cờ R_LECH_TAM. Cần xem lại bằng chứng từng trường hợp để kết luận cờ nhầm. Với `r1_L2_K1.csv`, `s02f17 #3366` có cờ E3 khớp audit và cờ E6 không khớp. Audit K2 xác nhận người đi bộ trên cam01/cam03/cam07 và ghi sửa kích thước hộp, nên cờ thưa điểm không phải căn cứ để xóa hộp. Ở `s01f31 #3344` trên cùng snapshot, audit ghi E8 vì hàng cây che dưới thân xe. Checker hiện chưa có luật đánh giá mức che khuất. `null` nghĩa là không có cờ để tính precision cho mã đó.
 
-E3 được đo bằng ngưỡng hiện tại theo Đơn A trên nhãn vòng 1. Báo cáo ghi hiệu năng của checker hiện tại trên dữ liệu và audit vòng 1. Vòng 2 đã dùng checker để sàng lọc. Ví dụ, K2 của L1 kiểm 20 cờ trên 39 hộp và chuyển một ca E5 cấp frame ở `s01f08` sang QC5. Đo đủ vòng 2 còn chờ snapshot và audit L3 K1 của Bình, sau đó là kiểm K2 của L3 và L4.
+E3 được đo bằng ngưỡng hiện tại theo Đơn A trên nhãn vòng 1. Kết quả dùng [audit gộp vòng 1](audit_log_r1.csv) và khớp lần chạy trên tám audit theo lượt.
+
+## Kết quả trên lô chính thức vòng 2
+
+Chạy 8 snapshot T và K1 của L1–L4 theo [lịch vòng 2](schedule_r2.csv) và [audit gộp vòng 2](audit_log_r2.csv). Cả bốn lượt K2 đã có snapshot. L3 K2 không phát sinh dòng lỗi, nên nội dung dữ liệu của audit gộp đã đủ để chạy. Checker sinh **140 cờ** và khớp **2 cờ**. Recall theo audit là **2/12 = 16,7%**. Precision tối thiểu là **2/140 = 1,4%**.
+
+| Mã lỗi | Cờ | Audit đối chiếu được | Khớp | Recall theo audit | Precision tối thiểu |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| E1 | 2 | 0 | 0 | `null` | 0/2 |
+| E2 | 27 | 2 | 1 | 1/2 (50,0%) | 1/27 (3,7%) |
+| E3 | 24 | 7 | 1 | 1/7 (14,3%) | 1/24 (4,2%) |
+| E4 | 0 | 1 | 0 | 0/1 | `null` |
+| E6 | 2 | 0 | 0 | `null` | 0/2 |
+| E7 | 85 | 0 | 0 | `null` | 0/85 |
+| E8 | 0 | 2 | 0 | 0/2 | `null` |
+
+Hai cờ khớp là E2 và E3 của `s03f20 #237` trên snapshot T của L3. Ba dòng E5 trong audit đi qua lượt quét frame vì không có ID hộp ở bản trước khi sửa. Hai dòng của `s01f08` ghi cùng một ca ở hai lượt kiểm. `null` biểu thị mẫu số bằng 0. Mẫu số recall là số lỗi audit đối chiếu được, còn mẫu số precision là số cờ của checker.
+
+Cổng L3 K2 giữ **22 cờ trên 56 hộp**. Ví dụ, `s03f20 #397` bị R_DAY gắn E2 khi dùng vùng lấy mẫu rộng. Nền sát chân đo ở khoảng −1,50 m và đáy hộp ở −1,22 m, chênh khoảng 0,28 m, dưới ngưỡng 0,30 m. [Biên bản rà L3 K2](L3_K2_r2.md).
 
 ### Chạy lại
 
-Chạy từ thư mục gốc của repo. Gộp các audit theo lượt vào thư mục local để đo. Báo cáo gộp chính thức thuộc phần của Bình.
+Chạy từ thư mục gốc của repo, thay đường dẫn Data-VF:
 
 ```sh
 mkdir -p local/script_eval
-awk 'FNR > 1 || NR == 1' ket-qua/audit_log_r1_L*_K*.csv > local/script_eval/audit_log_r1_working.csv
-python scripts/script_eval.py ket-qua/checks.py local/script_eval/audit_log_r1_working.csv \
-  --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv \
-  --data-vf "DUONG_DAN_DATA_VF" --round 1 \
-  --flags-out local/script_eval/flags_r1.csv --out local/script_eval/r1.json
+for round in 1 2; do
+  schedule=ket-qua/schedule.csv
+  if [ "$round" = 2 ]; then
+    schedule=ket-qua/schedule_r2.csv
+  fi
+  python scripts/script_eval.py ket-qua/checks.py "ket-qua/audit_log_r${round}.csv" \
+    --snapshots ket-qua/snapshots --schedule "$schedule" \
+    --data-vf "DUONG_DAN_DATA_VF" --round "$round" \
+    --flags-out "local/script_eval/flags_r${round}.csv" --out "local/script_eval/r${round}.json"
+done
 ```
